@@ -2,61 +2,67 @@
 
 # Muhammad Fayaz Khan
 
-### AI Software Engineer · Custom AI & Business Automation
+### AI Engineer · LangGraph, RAG & FastAPI
 
-I design and build practical AI systems that help businesses automate repetitive work, find answers in their documents, and serve customers around the clock.
+I architect and deploy stateful multi-agent workflows, hybrid RAG pipelines, and event-driven Python backends for production systems.
 
-[Portfolio](https://mfayazkhan.vercel.app) · [LinkedIn](https://linkedin.com/in/muhammad-fayaz-khan-271487381) · [Email](mailto:muhammadfayazkhan50@gmail.com)
+[Portfolio](https://mfayazkhan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mfayazkhan-ai) · [Email](mailto:muhammadfayazkhan50@gmail.com)
 
 </div>
 
 ---
 
-## What I Build
+## Core Engineering Focus
 
-- **AI agents and workflow automation** for customer support, appointment handling, and recurring business tasks
-- **Retrieval-augmented generation (RAG)** with hybrid search and source-grounded answers
-- **Full-stack AI applications** spanning Python APIs, data pipelines, and responsive web interfaces
+- **Stateful Agent Orchestration:** Designing deterministic multi-agent workflows with **LangGraph**, structured **Pydantic** outputs, state persistence, and fallback escalation paths.
+- **Production RAG Pipelines:** Building hybrid retrieval architectures combining dense vector search, BM25 keyword matching, and cross-encoder reranking for source-grounded generation.
+- **Event-Driven AI Backends:** Engineering asynchronous **FastAPI** services integrating REST APIs, WhatsApp Cloud API, and third-party courier/system webhooks.
 
-I work across the full product lifecycle—from system design and backend implementation to user experience and deployment.
+---
 
-## Selected Projects
+## Selected Systems
 
-### PakkaOrder — Autonomous COD Order Verification Agent
-Event-driven WhatsApp agent that verifies Cash-on-Delivery orders in real time and holds high-risk dispatches via courier webhooks.
-**Built with:** LangGraph · FastAPI · Pydantic · WhatsApp Cloud API · PostgreSQL
+### PakkaOrder — Autonomous COD Order-Verification Agent *(Production / Private)*
+Event-driven WhatsApp agent that verifies Cash-on-Delivery orders in real time and automatically holds or releases dispatches via courier webhooks.
+- **Architecture:** FastAPI webhook ingestion → stateful LangGraph conversation graph → deterministic confirmation/cancellation routing → automated courier status sync.
+- **Stack:** `Python` · `LangGraph` · `FastAPI` · `Pydantic` · `WhatsApp Cloud API` · `PostgreSQL`
 
-### ClinicFlow AI
-An AI receptionist concept that helps clinics handle appointment requests after hours, including booking, rescheduling, and email confirmations.
+### CompetiTrack AI — Autonomous Competitor Monitoring Agent
+Multi-step agent that tracks product pricing and stock changes across web sources and dispatches structured alerts.
+- **Stack:** `LangGraph` · `Playwright` · `FastAPI` · `Groq` · `Streamlit`
+- **Code:** [github.com/mfayazkhan50-AI/competitrack-ai](https://github.com/mfayazkhan50-AI/competitrack-ai)
 
-**Focus:** Business automation · AI agents · RAG
-[See the portfolio](https://mfayazkhan.vercel.app)
+### BizBrain — Hybrid RAG Document Intelligence
+Document Q&A system combining BM25 lexical search, ChromaDB vector retrieval, and Cohere reranking to deliver cited answers across PDFs.
+- **Stack:** `FastAPI` · `LangChain` · `ChromaDB` · `Cohere Rerank` · `Groq`
+- **Code:** [github.com/mfayazkhan50-AI/BizBrain](https://github.com/mfayazkhan50-AI/BizBrain)
 
-### CompetiTrack AI
-An autonomous competitor-monitoring agent that checks product prices and availability and sends alerts when it detects changes.
+### ClinicFlow AI — Autonomous Triage & Scheduling Backend
+Asynchronous backend handling patient intake, intent routing, and appointment scheduling via structured LLM tool-calling and automated confirmation triggers.
+- **Stack:** `Python` · `FastAPI` · `LLM Tool-Calling` · `Pydantic` · `Webhook Automation`
 
-**Built with:** LangGraph · Playwright · FastAPI · Streamlit
-[View the repository](https://github.com/mfayazkhan50-AI/competitrack-ai)
+### UrduGPT — Domain LLM Post-Training
+End-to-end post-training pipeline for Urdu language generation using Supervised Fine-Tuning (SFT) and Direct Preference Optimization (DPO).
+- **Stack:** `PyTorch` · `Hugging Face` · `SFT` · `DPO`
+- **Code:** [github.com/mfayazkhan50-AI/UrduGPT](https://github.com/mfayazkhan50-AI/UrduGPT)
 
-### BizBrain
-A business-document assistant that uses hybrid retrieval to answer questions across PDFs with relevant source context.
+---
 
-**Built with:** FastAPI · ChromaDB · LangChain · Chainlit
-[View the repository](https://github.com/mfayazkhan50-AI/BizBrain)
+## Technical Stack
 
-## Technical Focus
-
-| Area | Tools |
+| Layer | Technologies |
 | --- | --- |
-| AI & orchestration | LangChain, LangGraph, PyTorch, RAG |
-| Backend & APIs | Python, FastAPI, Pydantic, Docker |
-| Frontend & data | React, Next.js, ChromaDB, Qdrant |
-| Automation | Playwright, scheduled workflows |
+| **Agent & LLM Orchestration** | LangGraph, LangChain, Pydantic, LLM Tool-Calling, SFT / DPO |
+| **Retrieval & Vector Stores** | Hybrid RAG (BM25 + Dense), ChromaDB, Qdrant, Cohere Rerank |
+| **Backend & Infrastructure** | Python, FastAPI, REST & WhatsApp Webhooks, Docker, PostgreSQL |
+| **Frontend & Automation** | React, Next.js, Playwright, Streamlit |
 
-## Get in Touch
+---
 
-Available for AI automation projects and engineering collaboration.
+## Work With Me
 
+Available for remote AI engineering contracts and backend builds with AI agencies and startups.
+
+- **LinkedIn:** [linkedin.com/in/mfayazkhan-ai](https://www.linkedin.com/in/mfayazkhan-ai)
+- **Portfolio:** [mfayazkhan.vercel.app](https://mfayazkhan.vercel.app)
 - **Email:** [muhammadfayazkhan50@gmail.com](mailto:muhammadfayazkhan50@gmail.com)
-- **LinkedIn:** [muhammad-fayaz-khan](https://linkedin.com/in/muhammad-fayaz-khan-271487381)
-- **Portfolio:** [AI Solutions Portfolio](https://github.com/mfayazkhan50-AI/my_portfolio)
