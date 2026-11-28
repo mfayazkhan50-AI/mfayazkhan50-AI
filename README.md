@@ -22,6 +22,10 @@ I work across the full product lifecycle—from system design and backend implem
 
 ## Selected Projects
 
+### PakkaOrder — Autonomous COD Order Verification Agent
+Event-driven WhatsApp agent that verifies Cash-on-Delivery orders in real time and holds high-risk dispatches via courier webhooks.
+**Built with:** LangGraph · FastAPI · Pydantic · WhatsApp Cloud API · PostgreSQL
+
 ### ClinicFlow AI
 An AI receptionist concept that helps clinics handle appointment requests after hours, including booking, rescheduling, and email confirmations.
 
